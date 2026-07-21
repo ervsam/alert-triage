@@ -1,8 +1,9 @@
 "use client";
 
-import { Alert, STATUSES, Status } from "@/lib/types";
+import { Alert, Status } from "@/lib/types";
 import { SeverityBadge, StatusBadge } from "./Badges";
 import { formatDateTime } from "@/lib/format";
+import { FORWARD_ACTIONS, REOPENABLE_FROM, REOPEN_TARGET } from "@/lib/statusWorkflow";
 
 export function AlertDrawer({
   alert,
@@ -53,17 +54,37 @@ export function AlertDrawer({
         <span>{alert.assignee}</span>
       </div>
 
-      <div className="status-select">
-        <label htmlFor="status-select">Update status</label>
-        <select
-          id="status-select"
-          value={alert.status}
-          onChange={(e) => onStatusChange(alert.id, e.target.value as Status)}
-        >
-          {STATUSES.map((s) => (
-            <option key={s} value={s}>{s}</option>
-          ))}
-        </select>
+      <div className="status-actions">
+        <label>Update status</label>
+
+        {FORWARD_ACTIONS[alert.status].length > 0 && (
+          <div className="status-actions-row">
+            {FORWARD_ACTIONS[alert.status].map((action) => (
+              <button
+                key={action.target}
+                className="status-action-btn"
+                style={{ borderColor: `var(--status-${action.target.replace(/\s+/g, "").toLowerCase()})`, color: `var(--status-${action.target.replace(/\s+/g, "").toLowerCase()})` }}
+                onClick={() => onStatusChange(alert.id, action.target)}
+              >
+                {action.label}
+              </button>
+            ))}
+          </div>
+        )}
+
+        {REOPENABLE_FROM.includes(alert.status) && (
+          <div className="reopen-block">
+            <div className="reopen-hint">
+              This alert is {alert.status.toLowerCase()}. If it needs another look:
+            </div>
+            <button
+              className="reopen-btn"
+              onClick={() => onStatusChange(alert.id, REOPEN_TARGET)}
+            >
+              Reopen alert
+            </button>
+          </div>
+        )}
       </div>
 
       {related.length > 0 && (

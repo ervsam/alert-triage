@@ -4,42 +4,43 @@ A small Next.js + TypeScript triage view over ~200 mock security alerts. Run wit
 
 ## Key decisions & trade-offs
 
-- **State is local/in-memory** (`useState` in `app/page.tsx`), as the brief allows. All filtering/sorting is derived with `useMemo` over the raw 200-row array rather than incremental updates — at this scale that's simpler and fast enough; it would need to move server-side (pagination, indexed queries) well before 200 rows became 200k.
-- **No UI framework** (no Tailwind/component library) — hand-written CSS in `globals.css` to keep the exercise dependency-light and the intent visible, given the timebox.
-- **Severity sort uses a fixed rank map** (Critical → Informational), not alphabetical, since alphabetical severity order is meaningless to an analyst.
-- **ID column dropped from a "sortable by everything" default** — sorting defaults to newest-first by `createdAt`, which is what an analyst opens the tool wanting to see.
+- **State is local/in-memory** (`useState` in `app/page.tsx`), as the brief allows. Filtering/sorting is derived with `useMemo` over the raw array rather than incremental updates — simple and fast enough at 200 rows; would need to move server-side well before that became 200k.
+- **No UI framework** — hand-written CSS in `globals.css`, to keep the exercise dependency-light and the intent visible.
+- **Severity sorts by a fixed rank map** (Critical → Informational), not alphabetically, since alphabetical severity order is meaningless to an analyst.
+- **Status changes are action buttons, not a dropdown** (e.g. "Escalate," "Resolve"), with a separate "Reopen" action for Resolved/Closed alerts — modeled on how PagerDuty and CrowdStrike structure this, rather than a single list that mixes routine and exceptional transitions.
+- **Status and severity are shown as colored text**, not filled pills, to keep the table visually quiet at 200 rows.
 
-## UX improvements
+## UX improvement: bulk select + bulk status update
 
-### Bulk select + bulk status update
+Row checkboxes, a "select all visible" toggle, and a bulk action bar that appears once anything is selected. **Rationale:** SOC queues are routinely flooded with waves of near-duplicate alerts (the same pattern firing across many hosts), so clearing a batch in one action instead of triaging each one individually removes the single biggest source of manual-triage overhead analysts report.
 
-Real SOC queues frequently contain waves of near-duplicate alerts (e.g. the same brute-force pattern firing across a dozen hosts). Triaging those one at a time in a drawer is slow and is exactly the kind of toil this tool should remove. I added row checkboxes, a "select all visible" checkbox in the header, and a bulk action bar that appears once anything is selected, letting an analyst clear a batch of alerts to the same status in one action instead of N clicks. It only acts on currently filtered/visible rows, so a search + bulk-resolve is a natural workflow (e.g. filter to `source: SentinelOne` + `status: New`, select all, mark `In Progress`).
+Also added:
 
-### Related alerts on the same host
-
-The detail drawer now surfaces up to 4 other alerts tied to the same `host` as the one selected, most recent first, and clicking one jumps straight to it. When an analyst is investigating a single alert on a machine, they almost always need to know "has this host fired before?" — without this, that's a separate manual search in the SIEM. Surfacing it inline turns a single-alert investigation into host-level context for free.
-
-I'm deliberately calling out the limits of this rather than overselling it: the heuristic is intentionally shallow — same host, most recent 4, no time window or rule/IOC matching. Two alerts on the same host six weeks apart would show up as "related" even though they're almost certainly unconnected. A real correlation engine would narrow by recency (e.g. same host within the last 24–48h) and by whether the alerts share a detection rule or indicator, not just the asset. I chose the simple version because it's honest about what it actually checks and still catches the common case — a wave of alerts hitting one machine in a short window — without pretending to do correlation analysis this exercise doesn't have time for.
+- **Related alerts on the same host**, shown in the detail drawer. **Rationale:** an analyst investigating one alert almost always needs to know whether that host has fired before, without a separate manual search.
+- **Severity breakdown bar** below the alert count. **Rationale:** gives at-a-glance queue health without opening each alert.
 
 ## Backend piece: SQL over C#
 
-I chose the SQL schema/query option (`sql/status_update.sql`) over a C# ASP.NET endpoint. Reasoning: the interesting production question here is the *persistence and audit shape* of a status change, not the HTTP layer around it — and a security platform's regulatory obligations (SEC/HIPAA/NIS2/EU AI Act-style audit requirements, per D3's own positioning) live in the data model, not the controller. The schema includes an append-only `alert_status_history` table and notes on making the write atomic and trigger-backed so an audit row can never silently go missing.
+Chose the SQL schema/query option (`sql/status_update.sql`) over a C# ASP.NET endpoint: the interesting production question is the *persistence and audit shape* of a status change, not the HTTP layer around it. The schema includes an append-only `alert_status_history` table so an audit trail can't silently go missing.
+
+**Making it production-ready:**
+
+- **Optimistic concurrency** — a `version` column or `updated_at` check in the `WHERE` clause, so two analysts updating the same alert don't silently overwrite each other.
+- **Status as a foreign key**, not a free string — a small `statuses` lookup table once more than one system writes to this column, so a bad value can't corrupt it.
+- **Rate/size-limit the bulk update** server-side (e.g. max 200 ids per call) so a client bug or bad "select all" can't mass-update the table.
+- **`changed_by` from the authenticated session**, never client-supplied — otherwise the audit trail can't be trusted, which defeats its purpose.
 
 ## How I used AI coding agents
 
-I worked with Claude (via Claude's desktop/Cowork tooling) as a pair-programmer for this entire exercise, given a same-day deadline. Specifically:
+Worked with Claude as a pair-programmer for this exercise, given a same-day deadline.
 
-- **Delegated:** scaffolding the Next.js/TS project (package.json, tsconfig, next.config), generating the 200-row mock dataset, writing the component boilerplate (table, filter bar, drawer, bulk bar), and drafting the SQL schema/query.
-- **I directed:** the UX improvement choice (bulk actions) and the reasoning for SQL-over-C#, based on my own read of what D3's platform actually needs to demonstrate (audit trail, regulatory framing) from researching the company ahead of interviews.
-- **I verified rather than trusted blindly:** ran `next build` and a local `next start` smoke test myself to confirm the app actually compiles and renders 200 alerts correctly before treating any of it as done — didn't take a clean-looking diff as proof it worked.
-- **Overrode:** the initial sort-header wiring had a copy-paste bug (ID column sorting by title instead of id) that I caught and had corrected before it shipped.
-
-I'm not a strong Next.js/TypeScript developer today — this is an area I'm actively building (see my recent RAG project, which added Docker/CI for the same reason). I think that's worth stating plainly rather than implying otherwise: I can direct, review, and reason about a system like this, and I used AI tooling deliberately to close the execution gap on an unfamiliar stack under a tight deadline, the same way I'd expect to use it on the job.
+- **Delegated:** project scaffolding, the mock dataset, component boilerplate, and the SQL draft.
+- **I directed:** the UX choices and the SQL-over-C# call, based on my own research into what D3's platform needs to demonstrate (audit trail, regulatory framing).
+- **I verified rather than trusted blindly:** ran `next build`/`tsc --noEmit` and smoke-tested the app myself before treating any change as done.
+- **I overrode:** the status control. Claude's first pass used a plain dropdown with disabled options to block backward status moves. I pushed back and asked whether that matched how real SOC tools work — we checked Splunk ES, Microsoft Sentinel, PagerDuty, and CrowdStrike Falcon docs, and found that reopening closed/resolved items is normal (CrowdStrike even has "reopened" as a first-class status), and that PagerDuty uses distinct action buttons rather than a generic status list. I had it rebuilt around that: forward-action buttons per status, plus a separate, visually distinct "Reopen" action — closer to what analysts actually use, not just what was fastest to build.
 
 ## What I'd do differently for production
 
-- Move data to a real backend (the SQL design above) with pagination and server-side filtering instead of loading all alerts client-side.
-- Add optimistic concurrency on status updates (two analysts triaging the same alert shouldn't silently clobber each other).
-- Auth-scoped `changed_by` on every status change, not a client-supplied value.
-- Tests: at minimum, unit tests on the sort/filter logic and an integration test on the bulk-update path, given that's the highest-leverage place for a silent bug (updating the wrong rows).
-- Virtualized table rendering once alert volume goes from hundreds to thousands+.
+- Real backend with pagination/server-side filtering instead of client-side load of all rows (see SQL production-readiness notes above for the data-layer specifics).
+- Unit tests on sort/filter and status-transition logic; integration test on bulk-update.
+- Virtualized table rendering past a few thousand rows.

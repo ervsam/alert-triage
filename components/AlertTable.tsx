@@ -40,7 +40,11 @@ export function AlertTable({
   const header = (label: string, key: SortKey) => (
     <th onClick={() => onSort(key)}>
       {label}
-      {sortKey === key && <span className="arrow">{sortDir === "asc" ? "▲" : "▼"}</span>}
+      {sortKey === key ? (
+        <span className="sort-icon active">{sortDir === "asc" ? "▲" : "▼"}</span>
+      ) : (
+        <span className="sort-icon idle">⇅</span>
+      )}
     </th>
   );
 

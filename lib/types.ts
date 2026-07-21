@@ -15,3 +15,7 @@ export interface Alert {
 
 export const SEVERITIES: Severity[] = ["Critical", "High", "Medium", "Low", "Informational"];
 export const STATUSES: Status[] = ["New", "In Progress", "Escalated", "Resolved", "Closed"];
+
+// The status change control (which forward actions are available from a given
+// status, and when "Reopen" applies) lives in lib/statusWorkflow.ts, modeled
+// on how PagerDuty/CrowdStrike structure this rather than a generic dropdown.
