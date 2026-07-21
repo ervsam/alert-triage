@@ -1,8 +1,6 @@
-// Explicit locale + options so the server (Node's default locale/ICU) and the
-// client (browser's default locale) always produce identical output. Calling
-// `.toLocaleString()` with no arguments is what caused the hydration mismatch --
-// it silently uses whatever locale the runtime defaults to, which differs
-// between Node and a browser.
+// Locale is hardcoded so server and client always render the same text.
+// `.toLocaleString()` with no locale caused a hydration mismatch, since
+// Node and the browser used different default locales.
 const dateTimeFormatter = new Intl.DateTimeFormat("en-US", {
   year: "numeric",
   month: "numeric",

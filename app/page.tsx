@@ -27,10 +27,8 @@ export default function Home() {
   const DRAWER_MIN_WIDTH = 280;
   const DRAWER_MAX_WIDTH = 640;
 
-  // Drag-to-resize for the detail drawer. Tracked with a ref (not state) for
-  // the "is dragging" flag so the mousemove listener doesn't need to be
-  // re-added on every render -- only drawerWidth itself is state, since that's
-  // the only part that needs to trigger a re-render.
+  // Drag state lives in a ref, not state, so the mousemove listener isn't
+  // re-created on every render. Only drawerWidth needs to trigger one.
   useEffect(() => {
     function onMouseMove(e: MouseEvent) {
       if (!isResizingRef.current) return;
@@ -86,10 +84,7 @@ export default function Home() {
 
   const selectedAlert = alerts.find((a) => a.id === selectedId) ?? null;
 
-  // "Related" is intentionally a narrow heuristic: same host, most recent 4,
-  // excluding the alert itself. Good enough to catch an obvious wave of
-  // alerts hitting one machine; see README for why this is shallow and what
-  // a real correlation engine would add (time window, rule/IOC overlap).
+  // "Related" is a simple heuristic: same host, most recent 4.
   const relatedAlerts = useMemo(() => {
     if (!selectedAlert) return [];
     return alerts
@@ -139,7 +134,7 @@ export default function Home() {
       <header className="topbar">
         <div>
           <h1>Alert Triage Mini-View</h1>
-          <div className="subtitle">D3 Security — take-home exercise</div>
+          <div className="subtitle">D3 Security take-home exercise</div>
         </div>
       </header>
 

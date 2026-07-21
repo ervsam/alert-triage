@@ -4,8 +4,8 @@ export function SeverityBadge({ severity }: { severity: Severity }) {
   return <span className={`badge badge-${severity}`}>{severity}</span>;
 }
 
-// "In Progress" has a space, which isn't a valid CSS class token on its own --
-// strip it so `Status` values map cleanly to `badge-status-InProgress` etc.
+// CSS class names can't contain spaces, so strip them from multi-word
+// statuses like "In Progress" before using them in a class name.
 function statusClass(status: Status): string {
   return status.replace(/\s+/g, "");
 }

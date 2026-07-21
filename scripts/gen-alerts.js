@@ -55,7 +55,7 @@ for (let i = 1; i <= 200; i++) {
     source: pick(sources),
     createdAt: randomDate(14),
     assignee: pick(assignees),
-    host, // every alert is tied to an asset, even if the title text doesn't mention it (e.g. "failed logins for {user}" still happened on some machine)
+    host, // every alert is tied to a host, even if the title text doesn't mention it
   });
 }
 

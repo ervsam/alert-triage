@@ -1,6 +1,4 @@
 -- Minimal schema + query that would back the in-app status update in a real system.
--- Chosen over a C# endpoint for this exercise since the persistence/audit shape is
--- the part worth demonstrating; the API layer around it is comparatively boilerplate.
 
 -- 1. Core table (trimmed to the fields the UI actually uses)
 CREATE TABLE alerts (
@@ -13,10 +11,7 @@ CREATE TABLE alerts (
     assignee    VARCHAR(100)
 );
 
--- 2. Append-only audit trail -- every status change is a row, not an overwrite.
---    This is the piece a real SOC platform cannot skip: regulators (SEC, HIPAA,
---    NIS2, EU AI Act) expect a reconstructable history of who/what changed an
---    alert's disposition and when, not just the current state.
+-- 2. Append-only audit trail. Every status change is a new row, not an overwrite.
 CREATE TABLE alert_status_history (
     id           BIGSERIAL PRIMARY KEY,
     alert_id     VARCHAR(20) NOT NULL REFERENCES alerts(id),
@@ -29,34 +24,31 @@ CREATE TABLE alert_status_history (
 
 CREATE INDEX idx_alert_status_history_alert_id ON alert_status_history (alert_id);
 
--- 3. The actual status-update operation the drawer/bulk-bar would call.
---    Wrapped in a transaction so the audit row and the state change are atomic --
---    a partial write here (state updated, no audit row) is exactly the kind of
---    gap that fails a compliance review.
+-- 3. The status-update operation the drawer/bulk-bar would call. Wrapped
+--    in a transaction so the state change and audit row are atomic.
 BEGIN;
 
 UPDATE alerts
 SET status = :new_status
 WHERE id = :alert_id
-RETURNING status AS old_status_before_update;  -- capture for the history insert in app code,
-                                                -- or use a BEFORE UPDATE trigger instead (see note)
+RETURNING status AS old_status_before_update;
 
 INSERT INTO alert_status_history (alert_id, old_status, new_status, changed_by, reason)
 VALUES (:alert_id, :old_status, :new_status, :changed_by, :reason);
 
 COMMIT;
 
--- Note: in production I'd move the history insert into a trigger (AFTER UPDATE ON alerts)
--- rather than relying on the app to always remember to write both rows -- removes an
--- entire class of "audit row silently missing" bugs.
+-- Note: in production I'd move the history insert into a trigger
+-- (AFTER UPDATE ON alerts) instead of relying on the app to remember it.
+-- This removes an entire class of "audit row silently missing" bugs.
 
 -- 4. Bulk variant (backs the "apply status to N selected alerts" UX improvement):
 UPDATE alerts
 SET status = :new_status
 WHERE id = ANY(:alert_ids);   -- :alert_ids is an array param, e.g. ARRAY['ALRT-0001','ALRT-0002']
 
--- Same trigger-based audit approach covers this automatically -- one row per
--- affected alert, not one row for the whole batch, so per-alert history stays intact.
+-- The same trigger-based audit approach covers this automatically: one row
+-- per affected alert, not one row for the whole batch.
 
 
 -- Production-readiness notes:

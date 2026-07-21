@@ -1,20 +1,15 @@
 import { Status } from "./types";
 
-// Modeled after how real tools structure this rather than a generic status
-// picker: PagerDuty uses distinct action buttons (Acknowledge/Resolve) tied
-// to what's actually possible from the current state, and CrowdStrike Falcon
-// treats "reopened" as a first-class, deliberate status rather than blocking
-// backward movement outright. So: primary buttons for the expected forward
-// path, and a separate, visually distinct Reopen action for the exception
-// case (a closed/resolved alert turning out to need more work).
+// Status changes use action buttons instead of a dropdown, matching how
+// PagerDuty and CrowdStrike structure this: specific actions per state,
+// plus a separate Reopen action for closed or resolved alerts.
 
 export interface StatusAction {
   label: string;
   target: Status;
 }
 
-// The forward actions available from each status. Empty array means no
-// forward action makes sense from here -- only Closed is a true end state.
+// Forward actions available from each status. Closed has none since it's the end state.
 export const FORWARD_ACTIONS: Record<Status, StatusAction[]> = {
   New: [
     { label: "Start Investigating", target: "In Progress" },
@@ -29,8 +24,7 @@ export const FORWARD_ACTIONS: Record<Status, StatusAction[]> = {
   Closed: [],
 };
 
-// Statuses from which "Reopen" makes sense, and what it resets the alert to.
-// Reopening lands back in "In Progress", not "New" -- a reopened alert has
-// already been worked on and needs re-investigation, not a fresh queue entry.
+// Reopening returns to "In Progress", not "New", since the alert has
+// already been worked on and needs re-investigation, not a fresh entry.
 export const REOPENABLE_FROM: Status[] = ["Resolved", "Closed"];
 export const REOPEN_TARGET: Status = "In Progress";
