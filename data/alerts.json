@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "ALRT-0038",
+    "title": "Phishing email reported by j.doe",
+    "severity": "High",
+    "status": "Escalated",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-21T19:13:19.197Z",
+    "assignee": "T. Novak",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0113",
+    "title": "Suspicious PowerShell execution on SRV-FILE03",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "Splunk",
+    "createdAt": "2026-07-21T18:34:01.929Z",
+    "assignee": "Unassigned",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0165",
+    "title": "Privilege escalation attempt on WKS-1123",
+    "severity": "High",
+    "status": "In Progress",
+    "source": "Splunk",
+    "createdAt": "2026-07-21T16:16:03.531Z",
+    "assignee": "T. Novak",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0006",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "High",
+    "status": "New",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-21T13:19:44.958Z",
+    "assignee": "T. Novak",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0082",
+    "title": "Malware detected: Qakbot on SRV-WEB01",
+    "severity": "Low",
+    "status": "Escalated",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-21T13:14:03.966Z",
+    "assignee": "A. Chen",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0039",
+    "title": "Suspicious PowerShell execution on WKS-4471",
+    "severity": "Critical",
+    "status": "Resolved",
+    "source": "Splunk",
+    "createdAt": "2026-07-21T12:09:59.725Z",
+    "assignee": "A. Chen",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0147",
+    "title": "Disabled endpoint protection on SRV-FILE03",
+    "severity": "Medium",
+    "status": "New",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-21T11:09:40.114Z",
+    "assignee": "A. Chen",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0178",
+    "title": "New admin account created: a.rossi",
+    "severity": "High",
+    "status": "Escalated",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-21T09:04:27.527Z",
+    "assignee": "A. Chen",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0163",
+    "title": "Unusual data exfiltration volume from WKS-4471",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "Okta",
+    "createdAt": "2026-07-21T08:44:25.037Z",
+    "assignee": "Unassigned",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0092",
+    "title": "Phishing email reported by d.osborne",
+    "severity": "Low",
+    "status": "New",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-21T07:22:16.814Z",
+    "assignee": "A. Chen",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0069",
+    "title": "Unusual data exfiltration volume from WKS-8890",
+    "severity": "High",
+    "status": "Escalated",
+    "source": "Okta",
+    "createdAt": "2026-07-21T02:50:11.865Z",
+    "assignee": "M. Osei",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0015",
+    "title": "Impossible travel login for s.kim",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-21T00:12:53.891Z",
+    "assignee": "M. Osei",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0024",
+    "title": "New admin account created: j.doe",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-21T00:00:01.273Z",
+    "assignee": "Unassigned",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0167",
+    "title": "Malware detected: generic trojan on SRV-WEB01",
+    "severity": "Medium",
+    "status": "Escalated",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-20T23:42:23.691Z",
+    "assignee": "A. Chen",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0055",
+    "title": "Privilege escalation attempt on WKS-1123",
+    "severity": "Critical",
+    "status": "In Progress",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-20T22:52:44.999Z",
+    "assignee": "Unassigned",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0053",
+    "title": "Disabled endpoint protection on WKS-1123",
+    "severity": "Informational",
+    "status": "Escalated",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-20T21:28:46.403Z",
+    "assignee": "A. Chen",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0073",
+    "title": "Impossible travel login for a.rossi",
+    "severity": "Informational",
+    "status": "Closed",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-20T19:32:17.956Z",
+    "assignee": "A. Chen",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0111",
+    "title": "Suspicious PowerShell execution on WKS-8890",
+    "severity": "Low",
+    "status": "Escalated",
+    "source": "Splunk",
+    "createdAt": "2026-07-20T18:42:24.186Z",
+    "assignee": "R. Singh",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0133",
+    "title": "Privilege escalation attempt on WKS-4471",
+    "severity": "Critical",
+    "status": "Resolved",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-20T17:52:25.372Z",
+    "assignee": "Unassigned",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0064",
+    "title": "Privilege escalation attempt on SRV-WEB01",
+    "severity": "Informational",
+    "status": "New",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-20T16:15:04.722Z",
+    "assignee": "M. Osei",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0026",
+    "title": "Multiple failed logins for m.patel",
+    "severity": "Critical",
+    "status": "In Progress",
+    "source": "Okta",
+    "createdAt": "2026-07-20T14:48:30.278Z",
+    "assignee": "M. Osei",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0080",
+    "title": "Privilege escalation attempt on SRV-FILE03",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-20T12:53:38.224Z",
+    "assignee": "T. Novak",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0128",
+    "title": "Disabled endpoint protection on WKS-4471",
+    "severity": "Critical",
+    "status": "New",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-20T12:01:22.634Z",
+    "assignee": "T. Novak",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0014",
+    "title": "Phishing email reported by l.nguyen",
+    "severity": "Critical",
+    "status": "In Progress",
+    "source": "Okta",
+    "createdAt": "2026-07-20T10:05:30.562Z",
+    "assignee": "A. Chen",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0008",
+    "title": "Multiple failed logins for a.rossi",
+    "severity": "Informational",
+    "status": "New",
+    "source": "Splunk",
+    "createdAt": "2026-07-20T03:19:05.150Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0199",
+    "title": "New admin account created: d.osborne",
+    "severity": "Medium",
+    "status": "Escalated",
+    "source": "Okta",
+    "createdAt": "2026-07-20T00:33:14.315Z",
+    "assignee": "A. Chen",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0034",
+    "title": "Disabled endpoint protection on WKS-1123",
+    "severity": "High",
+    "status": "Resolved",
+    "source": "Splunk",
+    "createdAt": "2026-07-20T00:17:02.415Z",
+    "assignee": "Unassigned",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0095",
+    "title": "Impossible travel login for j.doe",
+    "severity": "Critical",
+    "status": "Resolved",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-19T23:38:05.947Z",
+    "assignee": "M. Osei",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0033",
+    "title": "Malware detected: generic trojan on SRV-WEB01",
+    "severity": "High",
+    "status": "In Progress",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-19T22:27:27.216Z",
+    "assignee": "R. Singh",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0049",
+    "title": "New admin account created: l.nguyen",
+    "severity": "Medium",
+    "status": "Escalated",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-19T22:09:34.439Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0200",
+    "title": "Ransomware indicator on SRV-FILE03",
+    "severity": "Low",
+    "status": "Escalated",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-19T20:26:17.253Z",
+    "assignee": "R. Singh",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0155",
+    "title": "Impossible travel login for m.patel",
+    "severity": "Critical",
+    "status": "Closed",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-19T19:50:54.847Z",
+    "assignee": "R. Singh",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0197",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "Informational",
+    "status": "Resolved",
+    "source": "Okta",
+    "createdAt": "2026-07-19T19:28:52.846Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0071",
+    "title": "Suspicious PowerShell execution on WKS-1123",
+    "severity": "Medium",
+    "status": "In Progress",
+    "source": "Okta",
+    "createdAt": "2026-07-19T19:26:55.265Z",
+    "assignee": "A. Chen",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0093",
+    "title": "New admin account created: l.nguyen",
+    "severity": "Informational",
+    "status": "Resolved",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-19T19:26:30.695Z",
+    "assignee": "A. Chen",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0068",
+    "title": "Privilege escalation attempt on SRV-WEB01",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "Splunk",
+    "createdAt": "2026-07-19T19:21:34.634Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0091",
+    "title": "Multiple failed logins for a.rossi",
+    "severity": "High",
+    "status": "New",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-19T14:57:16.837Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0142",
+    "title": "Impossible travel login for l.nguyen",
+    "severity": "Critical",
+    "status": "Closed",
+    "source": "Splunk",
+    "createdAt": "2026-07-19T09:31:30.804Z",
+    "assignee": "Unassigned",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0072",
+    "title": "Disabled endpoint protection on SRV-DB02",
+    "severity": "Critical",
+    "status": "In Progress",
+    "source": "Okta",
+    "createdAt": "2026-07-19T07:52:55.898Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0141",
+    "title": "Phishing email reported by m.patel",
+    "severity": "High",
+    "status": "Resolved",
+    "source": "Splunk",
+    "createdAt": "2026-07-19T06:42:36.027Z",
+    "assignee": "A. Chen",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0110",
+    "title": "Malware detected: generic trojan on SRV-DB02",
+    "severity": "Critical",
+    "status": "In Progress",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-19T06:22:34.472Z",
+    "assignee": "R. Singh",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0182",
+    "title": "Multiple failed logins for d.osborne",
+    "severity": "High",
+    "status": "Resolved",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-19T03:47:50.279Z",
+    "assignee": "T. Novak",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0060",
+    "title": "Unusual data exfiltration volume from WKS-8890",
+    "severity": "Medium",
+    "status": "Escalated",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-19T03:37:31.943Z",
+    "assignee": "T. Novak",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0037",
+    "title": "New admin account created: d.osborne",
+    "severity": "Informational",
+    "status": "Closed",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-19T02:45:34.916Z",
+    "assignee": "A. Chen",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0077",
+    "title": "Ransomware indicator on WKS-1123",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-19T02:20:21.895Z",
+    "assignee": "Unassigned",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0177",
+    "title": "New admin account created: l.nguyen",
+    "severity": "Critical",
+    "status": "Resolved",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-18T23:32:41.983Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0101",
+    "title": "Multiple failed logins for d.osborne",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-18T22:56:36.262Z",
+    "assignee": "M. Osei",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0136",
+    "title": "Brute force attempt against SRV-FILE03",
+    "severity": "Informational",
+    "status": "Escalated",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-18T22:09:48.735Z",
+    "assignee": "A. Chen",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0119",
+    "title": "Privilege escalation attempt on WKS-8890",
+    "severity": "High",
+    "status": "Closed",
+    "source": "Okta",
+    "createdAt": "2026-07-18T20:06:48.126Z",
+    "assignee": "A. Chen",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0123",
+    "title": "Phishing email reported by m.patel",
+    "severity": "Informational",
+    "status": "Resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-18T19:54:53.746Z",
+    "assignee": "A. Chen",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0007",
+    "title": "Privilege escalation attempt on WKS-8890",
+    "severity": "Medium",
+    "status": "In Progress",
+    "source": "Splunk",
+    "createdAt": "2026-07-18T17:10:05.758Z",
+    "assignee": "M. Osei",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0166",
+    "title": "Phishing email reported by m.patel",
+    "severity": "Informational",
+    "status": "Escalated",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-18T16:33:13.038Z",
+    "assignee": "T. Novak",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0121",
+    "title": "Privilege escalation attempt on SRV-WEB01",
+    "severity": "Informational",
+    "status": "Closed",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-18T16:29:45.835Z",
+    "assignee": "T. Novak",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0090",
+    "title": "Ransomware indicator on WKS-4471",
+    "severity": "Medium",
+    "status": "New",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-18T12:26:09.535Z",
+    "assignee": "A. Chen",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0062",
+    "title": "Impossible travel login for m.patel",
+    "severity": "Informational",
+    "status": "New",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-18T11:16:52.229Z",
+    "assignee": "R. Singh",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0160",
+    "title": "Suspicious PowerShell execution on SRV-WEB01",
+    "severity": "High",
+    "status": "In Progress",
+    "source": "Okta",
+    "createdAt": "2026-07-18T08:58:19.240Z",
+    "assignee": "T. Novak",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0137",
+    "title": "Phishing email reported by s.kim",
+    "severity": "Informational",
+    "status": "New",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-18T08:27:59.742Z",
+    "assignee": "R. Singh",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0013",
+    "title": "Unusual data exfiltration volume from WKS-8890",
+    "severity": "Low",
+    "status": "Escalated",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-18T07:13:44.757Z",
+    "assignee": "A. Chen",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0187",
+    "title": "Disabled endpoint protection on WKS-8890",
+    "severity": "High",
+    "status": "Resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-18T07:08:50.097Z",
+    "assignee": "Unassigned",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0004",
+    "title": "Multiple failed logins for j.doe",
+    "severity": "High",
+    "status": "Resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-18T06:55:44.435Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0020",
+    "title": "Suspicious PowerShell execution on WKS-4471",
+    "severity": "High",
+    "status": "Closed",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-18T05:43:48.359Z",
+    "assignee": "A. Chen",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0081",
+    "title": "Phishing email reported by l.nguyen",
+    "severity": "Medium",
+    "status": "New",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-18T03:37:44.904Z",
+    "assignee": "A. Chen",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0047",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "Critical",
+    "status": "Closed",
+    "source": "Okta",
+    "createdAt": "2026-07-18T03:02:36.787Z",
+    "assignee": "M. Osei",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0036",
+    "title": "Unusual data exfiltration volume from SRV-DB02",
+    "severity": "Informational",
+    "status": "Resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-18T01:16:05.948Z",
+    "assignee": "A. Chen",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0052",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "Medium",
+    "status": "Closed",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-18T01:00:41.488Z",
+    "assignee": "T. Novak",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0094",
+    "title": "Phishing email reported by a.rossi",
+    "severity": "Informational",
+    "status": "Closed",
+    "source": "Splunk",
+    "createdAt": "2026-07-18T00:50:20.896Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0150",
+    "title": "Privilege escalation attempt on WKS-1123",
+    "severity": "Informational",
+    "status": "Escalated",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-17T23:35:30.698Z",
+    "assignee": "A. Chen",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0028",
+    "title": "Privilege escalation attempt on SRV-WEB01",
+    "severity": "Medium",
+    "status": "Escalated",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-17T21:55:09.544Z",
+    "assignee": "A. Chen",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0170",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "High",
+    "status": "In Progress",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-17T19:34:44.148Z",
+    "assignee": "R. Singh",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0011",
+    "title": "Impossible travel login for m.patel",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "Okta",
+    "createdAt": "2026-07-17T16:44:09.164Z",
+    "assignee": "T. Novak",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0191",
+    "title": "Unusual data exfiltration volume from WKS-8890",
+    "severity": "Informational",
+    "status": "Resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-17T16:35:58.262Z",
+    "assignee": "M. Osei",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0009",
+    "title": "Impossible travel login for m.patel",
+    "severity": "High",
+    "status": "New",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-17T16:20:02.657Z",
+    "assignee": "T. Novak",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0042",
+    "title": "Unusual data exfiltration volume from WKS-4471",
+    "severity": "Critical",
+    "status": "New",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-17T15:45:41.267Z",
+    "assignee": "M. Osei",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0125",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "Critical",
+    "status": "Closed",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-17T15:12:43.465Z",
+    "assignee": "R. Singh",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0151",
+    "title": "Phishing email reported by l.nguyen",
+    "severity": "Critical",
+    "status": "Closed",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-17T12:54:31.485Z",
+    "assignee": "T. Novak",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0171",
+    "title": "Brute force attempt against SRV-DB02",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-17T11:07:20.061Z",
+    "assignee": "T. Novak",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0070",
+    "title": "Impossible travel login for s.kim",
+    "severity": "Medium",
+    "status": "New",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-17T10:47:19.690Z",
+    "assignee": "T. Novak",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0152",
+    "title": "Suspicious PowerShell execution on SRV-WEB01",
+    "severity": "Informational",
+    "status": "Closed",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-17T08:54:13.366Z",
+    "assignee": "M. Osei",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0046",
+    "title": "Disabled endpoint protection on SRV-FILE03",
+    "severity": "Critical",
+    "status": "Resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-17T08:10:23.760Z",
+    "assignee": "Unassigned",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0126",
+    "title": "Privilege escalation attempt on SRV-DB02",
+    "severity": "High",
+    "status": "Resolved",
+    "source": "Okta",
+    "createdAt": "2026-07-17T07:31:47.856Z",
+    "assignee": "R. Singh",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0076",
+    "title": "Ransomware indicator on WKS-4471",
+    "severity": "Informational",
+    "status": "Closed",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-17T03:35:43.558Z",
+    "assignee": "T. Novak",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0164",
+    "title": "New admin account created: l.nguyen",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-17T02:21:44.093Z",
+    "assignee": "T. Novak",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0139",
+    "title": "New admin account created: d.osborne",
+    "severity": "Medium",
+    "status": "In Progress",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-17T00:51:43.163Z",
+    "assignee": "M. Osei",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0102",
+    "title": "Phishing email reported by m.patel",
+    "severity": "Medium",
+    "status": "Closed",
+    "source": "Splunk",
+    "createdAt": "2026-07-16T23:31:10.705Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0096",
+    "title": "Privilege escalation attempt on WKS-8890",
+    "severity": "Medium",
+    "status": "New",
+    "source": "Splunk",
+    "createdAt": "2026-07-16T22:40:32.830Z",
+    "assignee": "T. Novak",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0146",
+    "title": "Impossible travel login for l.nguyen",
+    "severity": "Critical",
+    "status": "New",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-16T22:28:47.368Z",
+    "assignee": "M. Osei",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0003",
+    "title": "Disabled endpoint protection on WKS-8890",
+    "severity": "Low",
+    "status": "New",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-16T19:31:26.324Z",
+    "assignee": "A. Chen",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0078",
+    "title": "Disabled endpoint protection on SRV-FILE03",
+    "severity": "Medium",
+    "status": "In Progress",
+    "source": "Splunk",
+    "createdAt": "2026-07-16T17:21:11.544Z",
+    "assignee": "A. Chen",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0030",
+    "title": "Disabled endpoint protection on SRV-DB02",
+    "severity": "Critical",
+    "status": "In Progress",
+    "source": "Splunk",
+    "createdAt": "2026-07-16T15:25:38.673Z",
+    "assignee": "R. Singh",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0002",
+    "title": "Ransomware indicator on WKS-8890",
+    "severity": "Informational",
+    "status": "Closed",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-16T14:13:17.266Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0005",
+    "title": "Malware detected: Qakbot on SRV-FILE03",
+    "severity": "Medium",
+    "status": "Resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-16T11:21:38.982Z",
+    "assignee": "Unassigned",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0063",
+    "title": "Privilege escalation attempt on SRV-DB02",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-16T11:17:37.358Z",
+    "assignee": "T. Novak",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0159",
+    "title": "Malware detected: Qakbot on WKS-4471",
+    "severity": "Critical",
+    "status": "New",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-16T08:56:40.685Z",
+    "assignee": "Unassigned",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0168",
+    "title": "Impossible travel login for l.nguyen",
+    "severity": "High",
+    "status": "In Progress",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-16T06:36:43.354Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0016",
+    "title": "Privilege escalation attempt on SRV-WEB01",
+    "severity": "High",
+    "status": "In Progress",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-16T04:12:17.251Z",
+    "assignee": "R. Singh",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0079",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "Splunk",
+    "createdAt": "2026-07-16T03:22:03.985Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0032",
+    "title": "Phishing email reported by s.kim",
+    "severity": "Critical",
+    "status": "Closed",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-15T23:32:33.549Z",
+    "assignee": "T. Novak",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0083",
+    "title": "Impossible travel login for l.nguyen",
+    "severity": "Medium",
+    "status": "Escalated",
+    "source": "Splunk",
+    "createdAt": "2026-07-15T23:26:28.227Z",
+    "assignee": "R. Singh",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0153",
+    "title": "Disabled endpoint protection on SRV-DB02",
+    "severity": "High",
+    "status": "Escalated",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-15T23:17:20.788Z",
+    "assignee": "Unassigned",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0048",
+    "title": "Disabled endpoint protection on SRV-DB02",
+    "severity": "High",
+    "status": "Escalated",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-15T22:38:02.903Z",
+    "assignee": "M. Osei",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0103",
+    "title": "New admin account created: l.nguyen",
+    "severity": "Critical",
+    "status": "Resolved",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-15T19:59:28.285Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0131",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "Low",
+    "status": "Escalated",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-15T19:44:59.331Z",
+    "assignee": "Unassigned",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0084",
+    "title": "Disabled endpoint protection on SRV-FILE03",
+    "severity": "Medium",
+    "status": "Resolved",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-15T18:09:01.832Z",
+    "assignee": "M. Osei",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0086",
+    "title": "New admin account created: l.nguyen",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "Splunk",
+    "createdAt": "2026-07-15T17:36:36.508Z",
+    "assignee": "T. Novak",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0144",
+    "title": "Ransomware indicator on WKS-8890",
+    "severity": "Informational",
+    "status": "In Progress",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-15T13:44:08.832Z",
+    "assignee": "Unassigned",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0017",
+    "title": "Brute force attempt against SRV-FILE03",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-15T13:07:28.535Z",
+    "assignee": "A. Chen",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0105",
+    "title": "Privilege escalation attempt on WKS-4471",
+    "severity": "Medium",
+    "status": "Resolved",
+    "source": "Splunk",
+    "createdAt": "2026-07-15T10:22:25.591Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0106",
+    "title": "New admin account created: j.doe",
+    "severity": "Informational",
+    "status": "In Progress",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-15T10:22:05.556Z",
+    "assignee": "T. Novak",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0029",
+    "title": "Suspicious PowerShell execution on WKS-1123",
+    "severity": "Informational",
+    "status": "Closed",
+    "source": "Splunk",
+    "createdAt": "2026-07-15T09:59:18.321Z",
+    "assignee": "R. Singh",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0112",
+    "title": "Phishing email reported by d.osborne",
+    "severity": "Critical",
+    "status": "Resolved",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-15T09:42:53.726Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0061",
+    "title": "Unusual data exfiltration volume from SRV-FILE03",
+    "severity": "High",
+    "status": "Escalated",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-15T06:58:51.296Z",
+    "assignee": "M. Osei",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0022",
+    "title": "Disabled endpoint protection on WKS-8890",
+    "severity": "Critical",
+    "status": "In Progress",
+    "source": "Okta",
+    "createdAt": "2026-07-15T05:32:13.104Z",
+    "assignee": "R. Singh",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0190",
+    "title": "Privilege escalation attempt on SRV-DB02",
+    "severity": "Critical",
+    "status": "In Progress",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-15T05:23:11.687Z",
+    "assignee": "M. Osei",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0135",
+    "title": "Brute force attempt against WKS-1123",
+    "severity": "Critical",
+    "status": "Resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-15T01:33:39.965Z",
+    "assignee": "M. Osei",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0031",
+    "title": "Ransomware indicator on WKS-4471",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-14T21:52:41.667Z",
+    "assignee": "A. Chen",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0173",
+    "title": "Unusual data exfiltration volume from SRV-DB02",
+    "severity": "Informational",
+    "status": "Closed",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-14T21:40:46.786Z",
+    "assignee": "R. Singh",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0138",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "High",
+    "status": "Escalated",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-14T17:44:18.863Z",
+    "assignee": "T. Novak",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0041",
+    "title": "Brute force attempt against WKS-4471",
+    "severity": "Informational",
+    "status": "In Progress",
+    "source": "Okta",
+    "createdAt": "2026-07-14T14:04:29.556Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0027",
+    "title": "New admin account created: j.doe",
+    "severity": "Medium",
+    "status": "In Progress",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-14T13:37:58.050Z",
+    "assignee": "Unassigned",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0019",
+    "title": "Disabled endpoint protection on WKS-1123",
+    "severity": "Informational",
+    "status": "New",
+    "source": "Okta",
+    "createdAt": "2026-07-14T12:18:26.733Z",
+    "assignee": "A. Chen",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0129",
+    "title": "Suspicious PowerShell execution on SRV-DB02",
+    "severity": "Low",
+    "status": "Resolved",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-14T08:40:43.950Z",
+    "assignee": "T. Novak",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0195",
+    "title": "New admin account created: a.rossi",
+    "severity": "Low",
+    "status": "Escalated",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-14T08:34:03.721Z",
+    "assignee": "T. Novak",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0057",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "Informational",
+    "status": "Closed",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-14T06:16:50.239Z",
+    "assignee": "Unassigned",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0149",
+    "title": "Unusual data exfiltration volume from SRV-WEB01",
+    "severity": "Low",
+    "status": "New",
+    "source": "Splunk",
+    "createdAt": "2026-07-14T05:55:20.065Z",
+    "assignee": "A. Chen",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0148",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "Critical",
+    "status": "Closed",
+    "source": "Okta",
+    "createdAt": "2026-07-14T03:45:19.775Z",
+    "assignee": "T. Novak",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0175",
+    "title": "Multiple failed logins for d.osborne",
+    "severity": "Low",
+    "status": "Closed",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-14T00:20:00.961Z",
+    "assignee": "A. Chen",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0176",
+    "title": "Impossible travel login for d.osborne",
+    "severity": "Low",
+    "status": "New",
+    "source": "Okta",
+    "createdAt": "2026-07-13T19:14:51.002Z",
+    "assignee": "T. Novak",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0108",
+    "title": "Disabled endpoint protection on SRV-FILE03",
+    "severity": "Informational",
+    "status": "In Progress",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-13T17:54:34.031Z",
+    "assignee": "R. Singh",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0010",
+    "title": "Phishing email reported by s.kim",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-13T11:32:18.536Z",
+    "assignee": "Unassigned",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0054",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "High",
+    "status": "Resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-13T08:34:05.814Z",
+    "assignee": "R. Singh",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0186",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "High",
+    "status": "New",
+    "source": "Okta",
+    "createdAt": "2026-07-13T08:12:43.820Z",
+    "assignee": "A. Chen",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0127",
+    "title": "Privilege escalation attempt on SRV-FILE03",
+    "severity": "Medium",
+    "status": "Closed",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-13T04:51:56.727Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0192",
+    "title": "Impossible travel login for d.osborne",
+    "severity": "Informational",
+    "status": "Closed",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-13T02:51:33.022Z",
+    "assignee": "A. Chen",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0056",
+    "title": "Brute force attempt against WKS-4471",
+    "severity": "Critical",
+    "status": "Closed",
+    "source": "Okta",
+    "createdAt": "2026-07-12T20:08:31.396Z",
+    "assignee": "Unassigned",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0043",
+    "title": "Brute force attempt against WKS-8890",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-12T19:45:43.452Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0188",
+    "title": "Suspicious PowerShell execution on WKS-8890",
+    "severity": "Critical",
+    "status": "In Progress",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-12T15:29:28.835Z",
+    "assignee": "A. Chen",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0134",
+    "title": "New admin account created: s.kim",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-12T12:15:20.582Z",
+    "assignee": "A. Chen",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0181",
+    "title": "Ransomware indicator on WKS-4471",
+    "severity": "Low",
+    "status": "Escalated",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-12T11:12:44.219Z",
+    "assignee": "R. Singh",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0117",
+    "title": "Multiple failed logins for m.patel",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-12T10:37:47.731Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0097",
+    "title": "Impossible travel login for l.nguyen",
+    "severity": "Low",
+    "status": "Closed",
+    "source": "Okta",
+    "createdAt": "2026-07-12T09:44:50.201Z",
+    "assignee": "M. Osei",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0023",
+    "title": "Suspicious PowerShell execution on WKS-4471",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "Splunk",
+    "createdAt": "2026-07-12T09:29:15.973Z",
+    "assignee": "T. Novak",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0118",
+    "title": "Multiple failed logins for a.rossi",
+    "severity": "Critical",
+    "status": "Resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-12T07:41:06.930Z",
+    "assignee": "A. Chen",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0132",
+    "title": "Malware detected: generic trojan on WKS-1123",
+    "severity": "Medium",
+    "status": "Resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-12T05:28:35.638Z",
+    "assignee": "M. Osei",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0189",
+    "title": "Privilege escalation attempt on SRV-WEB01",
+    "severity": "High",
+    "status": "Resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-12T04:27:04.582Z",
+    "assignee": "A. Chen",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0157",
+    "title": "Malware detected: Cobalt Strike beacon on SRV-DB02",
+    "severity": "Informational",
+    "status": "In Progress",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-12T04:14:13.553Z",
+    "assignee": "T. Novak",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0087",
+    "title": "Unusual data exfiltration volume from WKS-1123",
+    "severity": "Informational",
+    "status": "Resolved",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-12T03:57:17.038Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0115",
+    "title": "Unusual data exfiltration volume from WKS-1123",
+    "severity": "Low",
+    "status": "New",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-12T00:07:34.898Z",
+    "assignee": "T. Novak",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0156",
+    "title": "Multiple failed logins for a.rossi",
+    "severity": "Critical",
+    "status": "New",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-11T23:48:21.931Z",
+    "assignee": "R. Singh",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0065",
+    "title": "Suspicious PowerShell execution on WKS-4471",
+    "severity": "Medium",
+    "status": "Resolved",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-11T22:50:20.192Z",
+    "assignee": "T. Novak",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0100",
+    "title": "Suspicious PowerShell execution on SRV-FILE03",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-11T21:27:41.418Z",
+    "assignee": "A. Chen",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0194",
+    "title": "Malware detected: Qakbot on SRV-FILE03",
+    "severity": "Informational",
+    "status": "Resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-11T20:58:04.131Z",
+    "assignee": "Unassigned",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0198",
+    "title": "Brute force attempt against SRV-FILE03",
+    "severity": "Low",
+    "status": "Escalated",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-11T15:43:05.081Z",
+    "assignee": "R. Singh",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0174",
+    "title": "Phishing email reported by m.patel",
+    "severity": "Medium",
+    "status": "Resolved",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-11T09:23:08.325Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0124",
+    "title": "Phishing email reported by l.nguyen",
+    "severity": "Critical",
+    "status": "In Progress",
+    "source": "Okta",
+    "createdAt": "2026-07-11T08:01:02.115Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0161",
+    "title": "Brute force attempt against WKS-4471",
+    "severity": "Critical",
+    "status": "New",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-11T04:33:07.169Z",
+    "assignee": "T. Novak",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0050",
+    "title": "New admin account created: s.kim",
+    "severity": "High",
+    "status": "New",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-11T03:00:02.849Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0012",
+    "title": "Phishing email reported by d.osborne",
+    "severity": "Low",
+    "status": "New",
+    "source": "Splunk",
+    "createdAt": "2026-07-10T18:26:54.182Z",
+    "assignee": "M. Osei",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0088",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "Critical",
+    "status": "In Progress",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-10T18:04:26.445Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0145",
+    "title": "Brute force attempt against SRV-FILE03",
+    "severity": "Low",
+    "status": "New",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-10T13:57:19.998Z",
+    "assignee": "T. Novak",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0114",
+    "title": "Disabled endpoint protection on SRV-FILE03",
+    "severity": "Critical",
+    "status": "In Progress",
+    "source": "Okta",
+    "createdAt": "2026-07-10T11:40:10.505Z",
+    "assignee": "Unassigned",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0193",
+    "title": "Privilege escalation attempt on WKS-1123",
+    "severity": "Medium",
+    "status": "Resolved",
+    "source": "Splunk",
+    "createdAt": "2026-07-10T11:25:37.778Z",
+    "assignee": "A. Chen",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0185",
+    "title": "Brute force attempt against WKS-4471",
+    "severity": "Informational",
+    "status": "Closed",
+    "source": "Splunk",
+    "createdAt": "2026-07-10T10:32:15.526Z",
+    "assignee": "M. Osei",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0018",
+    "title": "Phishing email reported by a.rossi",
+    "severity": "High",
+    "status": "In Progress",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-10T09:48:00.700Z",
+    "assignee": "M. Osei",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0044",
+    "title": "Brute force attempt against SRV-WEB01",
+    "severity": "Medium",
+    "status": "Closed",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-10T05:27:23.111Z",
+    "assignee": "A. Chen",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0059",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "Informational",
+    "status": "Resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-10T05:05:28.317Z",
+    "assignee": "M. Osei",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0140",
+    "title": "Brute force attempt against WKS-8890",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-10T03:21:42.164Z",
+    "assignee": "R. Singh",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0183",
+    "title": "Impossible travel login for a.rossi",
+    "severity": "High",
+    "status": "Closed",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-10T02:19:53.352Z",
+    "assignee": "T. Novak",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0074",
+    "title": "Malware detected: Emotet on SRV-WEB01",
+    "severity": "High",
+    "status": "Resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-10T02:16:40.952Z",
+    "assignee": "M. Osei",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0066",
+    "title": "Brute force attempt against SRV-FILE03",
+    "severity": "Critical",
+    "status": "New",
+    "source": "Okta",
+    "createdAt": "2026-07-09T23:25:34.035Z",
+    "assignee": "A. Chen",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0067",
+    "title": "Disabled endpoint protection on SRV-FILE03",
+    "severity": "High",
+    "status": "Resolved",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-09T21:47:31.848Z",
+    "assignee": "M. Osei",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0154",
+    "title": "Multiple failed logins for s.kim",
+    "severity": "Medium",
+    "status": "Closed",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-09T19:28:33.975Z",
+    "assignee": "T. Novak",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0058",
+    "title": "Disabled endpoint protection on WKS-1123",
+    "severity": "Low",
+    "status": "Resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-09T19:21:26.725Z",
+    "assignee": "T. Novak",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0179",
+    "title": "Impossible travel login for j.doe",
+    "severity": "Medium",
+    "status": "Resolved",
+    "source": "Okta",
+    "createdAt": "2026-07-09T14:05:09.625Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0107",
+    "title": "New admin account created: m.patel",
+    "severity": "Informational",
+    "status": "Resolved",
+    "source": "Okta",
+    "createdAt": "2026-07-09T13:50:11.065Z",
+    "assignee": "T. Novak",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0098",
+    "title": "Unusual data exfiltration volume from WKS-4471",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "Splunk",
+    "createdAt": "2026-07-09T13:17:10.785Z",
+    "assignee": "Unassigned",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0025",
+    "title": "Unusual data exfiltration volume from SRV-WEB01",
+    "severity": "Medium",
+    "status": "In Progress",
+    "source": "Splunk",
+    "createdAt": "2026-07-09T11:46:15.558Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0130",
+    "title": "Phishing email reported by d.osborne",
+    "severity": "High",
+    "status": "Closed",
+    "source": "Okta",
+    "createdAt": "2026-07-09T08:00:40.168Z",
+    "assignee": "R. Singh",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0180",
+    "title": "Phishing email reported by s.kim",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-09T05:01:49.237Z",
+    "assignee": "T. Novak",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0169",
+    "title": "New admin account created: s.kim",
+    "severity": "Critical",
+    "status": "New",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-09T03:41:39.996Z",
+    "assignee": "Unassigned",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0099",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "Critical",
+    "status": "Resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-07-09T02:36:17.738Z",
+    "assignee": "R. Singh",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0122",
+    "title": "Unusual data exfiltration volume from SRV-WEB01",
+    "severity": "Informational",
+    "status": "New",
+    "source": "Okta",
+    "createdAt": "2026-07-09T00:55:48.633Z",
+    "assignee": "R. Singh",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0172",
+    "title": "Malware detected: Qakbot on SRV-DB02",
+    "severity": "High",
+    "status": "In Progress",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-09T00:07:37.024Z",
+    "assignee": "M. Osei",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0196",
+    "title": "Ransomware indicator on WKS-4471",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-08T22:23:53.024Z",
+    "assignee": "A. Chen",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0184",
+    "title": "New admin account created: j.doe",
+    "severity": "Low",
+    "status": "Closed",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-08T22:16:32.174Z",
+    "assignee": "M. Osei",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0085",
+    "title": "Malware detected: Lumma Stealer on SRV-WEB01",
+    "severity": "Medium",
+    "status": "Escalated",
+    "source": "Okta",
+    "createdAt": "2026-07-08T18:38:53.249Z",
+    "assignee": "Unassigned",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0109",
+    "title": "Disabled endpoint protection on SRV-DB02",
+    "severity": "Critical",
+    "status": "Closed",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-08T15:39:57.360Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0045",
+    "title": "Multiple failed logins for a.rossi",
+    "severity": "Informational",
+    "status": "New",
+    "source": "Okta",
+    "createdAt": "2026-07-08T15:34:53.734Z",
+    "assignee": "R. Singh",
+    "host": "WKS-1123"
+  },
+  {
+    "id": "ALRT-0021",
+    "title": "Disabled endpoint protection on WKS-4471",
+    "severity": "Medium",
+    "status": "New",
+    "source": "Okta",
+    "createdAt": "2026-07-08T11:56:35.139Z",
+    "assignee": "T. Novak",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0104",
+    "title": "New admin account created: s.kim",
+    "severity": "Low",
+    "status": "In Progress",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-08T10:49:41.126Z",
+    "assignee": "A. Chen",
+    "host": "SRV-FILE03"
+  },
+  {
+    "id": "ALRT-0162",
+    "title": "Outbound connection to known C2 IP",
+    "severity": "Medium",
+    "status": "Resolved",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-08T08:42:00.622Z",
+    "assignee": "R. Singh",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0158",
+    "title": "Suspicious PowerShell execution on WKS-8890",
+    "severity": "Informational",
+    "status": "New",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-08T08:26:05.498Z",
+    "assignee": "J. Alvarez",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0143",
+    "title": "Malware detected: Lumma Stealer on SRV-WEB01",
+    "severity": "Medium",
+    "status": "Escalated",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-08T06:43:18.088Z",
+    "assignee": "A. Chen",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0001",
+    "title": "Phishing email reported by m.patel",
+    "severity": "Medium",
+    "status": "New",
+    "source": "Okta",
+    "createdAt": "2026-07-08T05:50:47.842Z",
+    "assignee": "R. Singh",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0040",
+    "title": "Malware detected: generic trojan on WKS-8890",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "Splunk",
+    "createdAt": "2026-07-08T02:20:39.185Z",
+    "assignee": "A. Chen",
+    "host": "WKS-8890"
+  },
+  {
+    "id": "ALRT-0089",
+    "title": "Ransomware indicator on SRV-DB02",
+    "severity": "High",
+    "status": "In Progress",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-08T01:09:38.839Z",
+    "assignee": "A. Chen",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0116",
+    "title": "Ransomware indicator on SRV-DB02",
+    "severity": "Critical",
+    "status": "Closed",
+    "source": "Microsoft Sentinel",
+    "createdAt": "2026-07-08T00:42:30.851Z",
+    "assignee": "R. Singh",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0051",
+    "title": "Privilege escalation attempt on SRV-WEB01",
+    "severity": "High",
+    "status": "New",
+    "source": "Okta",
+    "createdAt": "2026-07-08T00:36:26.156Z",
+    "assignee": "J. Alvarez",
+    "host": "SRV-WEB01"
+  },
+  {
+    "id": "ALRT-0035",
+    "title": "Suspicious PowerShell execution on SRV-DB02",
+    "severity": "High",
+    "status": "Closed",
+    "source": "Proofpoint",
+    "createdAt": "2026-07-08T00:29:25.045Z",
+    "assignee": "T. Novak",
+    "host": "SRV-DB02"
+  },
+  {
+    "id": "ALRT-0120",
+    "title": "Privilege escalation attempt on WKS-4471",
+    "severity": "Critical",
+    "status": "Escalated",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-07T22:19:47.821Z",
+    "assignee": "Unassigned",
+    "host": "WKS-4471"
+  },
+  {
+    "id": "ALRT-0075",
+    "title": "Phishing email reported by a.rossi",
+    "severity": "Critical",
+    "status": "New",
+    "source": "SentinelOne",
+    "createdAt": "2026-07-07T20:16:18.439Z",
+    "assignee": "A. Chen",
+    "host": "WKS-4471"
+  }
+]
