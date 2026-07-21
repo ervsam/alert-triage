@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import rawAlerts from "@/data/alerts.json";
 import { Alert, Status } from "@/lib/types";
 import { FilterBar, Filters } from "@/components/FilterBar";
@@ -21,6 +21,44 @@ export default function Home() {
   const [sortKey, setSortKey] = useState<SortKey>("createdAt");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("desc");
   const [checkedIds, setCheckedIds] = useState<Set<string>>(new Set());
+  const [drawerWidth, setDrawerWidth] = useState(380);
+  const isResizingRef = useRef(false);
+
+  const DRAWER_MIN_WIDTH = 280;
+  const DRAWER_MAX_WIDTH = 640;
+
+  // Drag-to-resize for the detail drawer. Tracked with a ref (not state) for
+  // the "is dragging" flag so the mousemove listener doesn't need to be
+  // re-added on every render -- only drawerWidth itself is state, since that's
+  // the only part that needs to trigger a re-render.
+  useEffect(() => {
+    function onMouseMove(e: MouseEvent) {
+      if (!isResizingRef.current) return;
+      const newWidth = window.innerWidth - e.clientX;
+      const clamped = Math.min(DRAWER_MAX_WIDTH, Math.max(DRAWER_MIN_WIDTH, newWidth));
+      setDrawerWidth(clamped);
+    }
+    function onMouseUp() {
+      if (isResizingRef.current) {
+        isResizingRef.current = false;
+        document.body.style.cursor = "";
+        document.body.style.userSelect = "";
+      }
+    }
+    window.addEventListener("mousemove", onMouseMove);
+    window.addEventListener("mouseup", onMouseUp);
+    return () => {
+      window.removeEventListener("mousemove", onMouseMove);
+      window.removeEventListener("mouseup", onMouseUp);
+    };
+  }, []);
+
+  function handleDrawerResizeStart(e: React.MouseEvent) {
+    e.preventDefault();
+    isResizingRef.current = true;
+    document.body.style.cursor = "col-resize";
+    document.body.style.userSelect = "none";
+  }
 
   const sources = useMemo(
     () => Array.from(new Set(alerts.map((a) => a.source))).sort(),
@@ -145,6 +183,8 @@ export default function Home() {
           related={relatedAlerts}
           onStatusChange={handleStatusChange}
           onSelectRelated={setSelectedId}
+          width={drawerWidth}
+          onResizeStart={handleDrawerResizeStart}
         />
       </div>
     </div>

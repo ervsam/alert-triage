@@ -10,22 +10,36 @@ export function AlertDrawer({
   related,
   onStatusChange,
   onSelectRelated,
+  width,
+  onResizeStart,
 }: {
   alert: Alert | null;
   related: Alert[];
   onStatusChange: (id: string, status: Status) => void;
   onSelectRelated: (id: string) => void;
+  width: number;
+  onResizeStart: (e: React.MouseEvent) => void;
 }) {
+  const resizeHandle = (
+    <div
+      className="drawer-resize-handle"
+      onMouseDown={onResizeStart}
+      title="Drag to resize"
+    />
+  );
+
   if (!alert) {
     return (
-      <div className="drawer-empty">
+      <div className="drawer-empty" style={{ width }}>
+        {resizeHandle}
         Select an alert to see details.
       </div>
     );
   }
 
   return (
-    <div className="drawer">
+    <div className="drawer" style={{ width }}>
+      {resizeHandle}
       <h2>{alert.title}</h2>
       <div className="drawer-id">{alert.id}</div>
 
@@ -54,7 +68,7 @@ export function AlertDrawer({
         <span>{alert.assignee}</span>
       </div>
 
-      <div className="status-actions">
+      <div className="drawer-card status-actions">
         <label>Update status</label>
 
         {FORWARD_ACTIONS[alert.status].length > 0 && (
@@ -88,7 +102,7 @@ export function AlertDrawer({
       </div>
 
       {related.length > 0 && (
-        <div className="related-section">
+        <div className="drawer-card related-section">
           <div className="related-header">Related on same host ({related.length})</div>
           {related.map((r) => (
             <button

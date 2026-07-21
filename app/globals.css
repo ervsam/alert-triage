@@ -246,10 +246,12 @@ tbody tr.selected-row {
 .dot-Low { background: var(--low); }
 .dot-Informational { background: var(--info); }
 
-.related-section {
-  margin-top: 20px;
-  padding-top: 16px;
-  border-top: 1px solid var(--border);
+.drawer-card {
+  margin-top: 16px;
+  padding: 14px 16px;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
 }
 
 .related-header {
@@ -296,7 +298,7 @@ tbody tr.selected-row {
 }
 
 .drawer {
-  width: 380px;
+  position: relative;
   flex-shrink: 0;
   border-left: 1px solid var(--border);
   background: var(--panel);
@@ -305,13 +307,29 @@ tbody tr.selected-row {
 }
 
 .drawer-empty {
-  width: 380px;
+  position: relative;
   flex-shrink: 0;
   border-left: 1px solid var(--border);
   background: var(--panel);
   padding: 20px;
   color: var(--text-dim);
   font-size: 13px;
+}
+
+.drawer-resize-handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -4px;
+  width: 8px;
+  cursor: col-resize;
+  z-index: 5;
+}
+
+.drawer-resize-handle:hover,
+.drawer-resize-handle:active {
+  background: var(--accent);
+  opacity: 0.3;
 }
 
 .drawer h2 {
@@ -335,10 +353,6 @@ tbody tr.selected-row {
 
 .field-row .label {
   color: var(--text-dim);
-}
-
-.status-actions {
-  margin-top: 16px;
 }
 
 .status-actions > label {
