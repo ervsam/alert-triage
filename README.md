@@ -2,6 +2,8 @@
 
 A small Next.js + TypeScript triage view over ~200 mock security alerts. Run with `npm install && npm run dev`, open `localhost:3000`.
 
+See demo/triage-demo.mp4 for a walkthrough.
+
 ## Key decisions & trade-offs
 
 - **State is local/in-memory** (`useState` in `app/page.tsx`), as the brief allows. Filtering/sorting is derived with `useMemo` over the raw array rather than incremental updates — simple and fast enough at 200 rows; would need to move server-side well before that became 200k.
